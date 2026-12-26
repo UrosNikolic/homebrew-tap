@@ -1,0 +1,21 @@
+name: install
+on:
+  push:
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  bloodql:
+    runs-on: macos-15
+    timeout-minutes: 15
+    steps:
+      - name: Install it the way everybody does
+        run: brew install urosnikolic/tap/bloodql
+      - name: It says its version
+        run: bloodql --version
+      - name: Homebrew's own checks
+        run: |
+          brew test urosnikolic/tap/bloodql
+          brew style urosnikolic/tap/bloodql
+      - name: It goes away again
+        run: brew uninstall bloodql
