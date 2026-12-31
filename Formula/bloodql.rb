@@ -1,9 +1,9 @@
 class Bloodql < Formula
   desc "Fastest open source database GUI"
   homepage "https://bloodql.com"
-  url "https://bloodql.com/releases/1.3.0/BloodQL-macos-arm64.zip"
-  version "1.3.0"
-  sha256 "a79fe4b51bb217e04cef64841a11f3b33abc8e355d660f87373e8194897c5c4c"
+  url "https://bloodql.com/releases/1.4.1/BloodQL-macos-arm64.zip"
+  version "1.4.1"
+  sha256 "476c8606c6a9f6700bceb332ab6529411e6624cbfc2099e45aa815991e1e0172"
   license "MIT"
 
   livecheck do
